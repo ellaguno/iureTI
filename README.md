@@ -196,6 +196,10 @@ uv run pytest
 
 </details>
 
+## Support this project
+
+☕ If you find this project useful, you can support it: [buy me a coffee](https://buymeacoffee.com/ellaguno).
+
 ## License
 
 [Apache License 2.0](LICENSE). See also [NOTICE](NOTICE): the license grants no rights to the names

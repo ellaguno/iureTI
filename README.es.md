@@ -192,6 +192,10 @@ uv run pytest
 
 </details>
 
+## Apoya este proyecto
+
+☕ Si este proyecto te sirve, puedes apoyarlo: [cómprame un café](https://buymeacoffee.com/ellaguno).
+
 ## Licencia
 
 [Apache License 2.0](LICENSE). Ver también [NOTICE](NOTICE): la licencia no otorga derechos sobre los
